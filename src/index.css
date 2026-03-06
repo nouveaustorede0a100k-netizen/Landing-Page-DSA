@@ -1,0 +1,4 @@
+/* Reset minimal — le composant gère la plupart des styles */
+#root {
+  min-height: 100%;
+}
