@@ -310,7 +310,7 @@ export default function FormationDSALanding() {
         @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
         *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; }
-        body { background: #ffffff; color: #1a1a2e; -webkit-font-smoothing: antialiased; }
+        body { background: #ffffff; color: #1a1a2e; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
         @keyframes slideDown { from { opacity: 0; transform: translateY(-24px); } to { opacity: 1; transform: translateY(0); } }
         @keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.85; transform: scale(1.05); } }
         ::selection { background: rgba(37,99,235,0.15); color: #1a1a2e; }
@@ -319,13 +319,13 @@ export default function FormationDSALanding() {
       <WhatsAppButton />
       <Header />
 
-      <div style={{ fontFamily: "'Inter', sans-serif" }}>
+      <div style={{ fontFamily: "'Inter', sans-serif", paddingTop: "64px" }}>
 
         {/* URGENCY BAR */}
         <div style={{
           background: "#1a1a2e", padding: "12px 20px", textAlign: "center",
           fontSize: "13px", fontWeight: 600, color: "#fff",
-          fontFamily: "'Inter', sans-serif", letterSpacing: "-0.1px", marginTop: "64px",
+          fontFamily: "'Inter', sans-serif", letterSpacing: "-0.1px",
         }}>
           🔥 Nouveau tarif : <span style={{ color: "#60a5fa" }}>497 €</span> au lieu de <span style={{ textDecoration: "line-through", opacity: 0.6 }}>997 €</span> — Économise 500 € aujourd&apos;hui
         </div>
